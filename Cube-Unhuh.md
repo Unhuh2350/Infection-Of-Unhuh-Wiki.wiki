@@ -11,6 +11,7 @@
 ---
 
 * Created when a non-Unhuh creature dies while affected by Error Of Unhuh.
+* Naturally spawns at night from the beginning of the world until the end of the Preparation Phase.
 
 ### **Statistics**
 
@@ -54,5 +55,5 @@
 
 ---
 
-* One of the weakest Normal-Type Unhuhs.
+* One of the weakest Normal Mobs.
 * Created through the corruption process rather than natural spawning.
