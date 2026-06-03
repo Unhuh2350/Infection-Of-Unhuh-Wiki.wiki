@@ -38,6 +38,7 @@
 ---
 
 * Deals area damage, allowing it to infect multiple non-Unhuh targets at once.
+* Is Classified As Start Mob.
 * Flame Variants set targets on fire for 20 seconds upon a successful hit.
 
 ### **Drops**
