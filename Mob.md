@@ -3,3 +3,4 @@
 - [[Unhuh Scorpion]]
 - [[Unhuh Mantis]]
 - [[Poacher Unhuh]]
+- [[Giggle Unhuh]]
