@@ -12,6 +12,7 @@
 ---
 
 * Created when a non-Unhuh creature dies while affected by Error Of Unhuh.
+* Naturally spawns at night from the After Infection Phase, until the end of the Preparation Phase.
 
 ### **Statistics**
 
