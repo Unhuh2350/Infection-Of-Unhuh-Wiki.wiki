@@ -62,5 +62,5 @@
 
 ---
 
-* Represents the standard form of a Normal-Type Unhuh.
+* Represents the standard form of a Normal Mob.
 * Faster than most vanilla zombies.
