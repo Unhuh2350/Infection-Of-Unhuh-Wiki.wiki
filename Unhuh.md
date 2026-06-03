@@ -40,6 +40,7 @@
 * Can open doors.
 * Builds Unhuh Cobblestone pillars to reach elevated targets during later phases.
 * Is Classified As Normal Mob.
+* Can Swim.
 
 ### **Drops**
 
