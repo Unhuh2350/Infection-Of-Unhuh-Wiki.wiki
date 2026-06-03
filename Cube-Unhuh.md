@@ -1,4 +1,5 @@
 ## **Cube Unhuh**
+<img width="76" height="101" alt="cubeunhuh" src="https://github.com/user-attachments/assets/6cf769b9-4f5e-45d3-b65f-58d429432896" />
 
 ---
 
@@ -11,7 +12,7 @@
 ---
 
 * Created when a non-Unhuh creature dies while affected by Error Of Unhuh.
-* Naturally spawns at night from the beginning of the world until the end of the Preparation Phase.
+* Naturally spawns at night from the After Infection Phase, until the end of the Preparation Phase.
 
 ### **Statistics**
 
@@ -56,4 +57,4 @@
 ---
 
 * One of the weakest Normal Mobs.
-* Created through the corruption process rather than natural spawning.
+* Created through the Error process rather than natural spawning.
