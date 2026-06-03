@@ -7,13 +7,13 @@
 
 ---
 
-**Spawning**
+### **Spawning**
 
 ---
 
 * Naturally spawns at night from the beginning of the world until the end of the Preparation Phase.
 
-**Statistics**
+### **Statistics**
 
 ---
 
@@ -21,7 +21,7 @@
 * Attack Damage: 6
 * XP: 5
 
-**Status Effects**
+### **Status Effects**
 
 ---
 
@@ -29,7 +29,7 @@
 * Life Destruction (Weird Variant only)
 * Radioactivity (0:30) (Radioactivity Variant only)
 
-**Abilities**
+### **Abilities**
 
 ---
 
@@ -38,7 +38,7 @@
 * Creatures killed by an Unhuh Scorpion may be converted into General-Type Unhuhs.
 * Evolves into an **Unhuh Mantis** after obtaining 13 Evolution Points.
 
-**Attack Conditions**
+### **Attack Conditions**
 
 ---
 
@@ -48,14 +48,14 @@
   * Both the Unhuh and its ally have more than 50% health remaining.
 * These restrictions are removed during the Infection Phase.
 
-**Drops**
+### **Drops**
 
 ---
 
 * Unhuh Scorpion Stinger (0–1)
 * Unhuh Crystal (0–1)
 
-**Variants**
+### **Variants**
 
 ---
 
@@ -63,7 +63,7 @@
 * Weird
 * Radioactivity
 
-**Notes**
+### **Notes**
 
 ---
 
