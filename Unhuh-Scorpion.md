@@ -34,8 +34,9 @@
 ---
 
 * Before the Infection Phase, approaches animals and monsters and releases an Unhuh Error cloud. (5-second cooldown)
+* Is Classified As Start Mob.
 * Flame Variants set targets on fire for 10 seconds upon a successful hit.
-* Creatures killed by an Unhuh Scorpion may be converted into General-Type Unhuhs.
+* Creatures killed by an Unhuh Scorpion may be converted into Normal Mobs.
 * Evolves into an **Unhuh Mantis** after obtaining 13 Evolution Points.
 
 ### **Attack Conditions**
@@ -52,7 +53,7 @@
 
 ---
 
-* Unhuh Scorpion Stinger (0–1)
+* Unhuh Scorpion Sting (0–1)
 * Unhuh Crystal (0–1)
 
 ### **Variants**
